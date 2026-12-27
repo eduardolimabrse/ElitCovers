@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:43:11.300907Z",
+  "updated_at": "2026-12-27T19:45:35.886762Z",
   "dimensions": "300x400",
   "total": 1,
   "covers": [
@@ -7,12 +7,12 @@
       "id": 1,
       "name": "Santa Claus: A Verdadeira História do Papai Noel - 1985",
       "genre": "Fantasia",
-      "cover_url": "https://www.google.com/imgres?q=santa%20claus%201985%20a%20verdadeira%20historia%20do%20papai%20noel%20cover%20300x400&imgurl=https%3A%2F%2Fwww.cineplayers.com%2Fsites%2Fdefault%2Ffiles%2Fposters%2F16537_poster.jpg&imgrefurl=https%3A%2F%2Fwww.cineplayers.com%2Ffilmes%2Fsanta-claus-a-verdadeira-historia-de-papai-noel&docid=Mjme5rVjTI5UMM&tbnid=75VtWAWH6_JtuM&vet=12ahUKEwjXmbjtq_SYAxU-LLkGHQ-rEAEQnPAOegUIqwIQAA..i&w=220&h=326&hcb=2&ved=2ahUKEwjXmbjtq_SYAxU-LLkGHQ-rEAEQnPAOegUIqwIQAA",
-      "local_filename": "",
+      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/SantaClausAVerdadeiraHistoriadoPapaiNoel_1798400729.jpg",
+      "local_filename": "SantaClausAVerdadeiraHistoriadoPapaiNoel_1798400729.jpg",
       "width_px": 300,
       "height_px": 400,
       "is_active": 1,
-      "updated_at": "2026-12-27T16:42:58"
+      "updated_at": "2026-12-27T16:45:29"
     }
   ]
 }
