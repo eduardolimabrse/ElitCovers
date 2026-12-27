@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T19:45:35.886762Z",
+  "updated_at": "2026-12-27T23:22:03.557405Z",
   "dimensions": "300x400",
   "total": 1,
   "covers": [
     {
       "id": 1,
-      "name": "Santa Claus: A Verdadeira História do Papai Noel - 1985",
+      "name": "Santa Claus: A Verdadeira Historia de Papai Noel - 1985",
       "genre": "Fantasia",
-      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/SantaClausAVerdadeiraHistoriadoPapaiNoel_1798400729.jpg",
-      "local_filename": "SantaClausAVerdadeiraHistoriadoPapaiNoel_1798400729.jpg",
+      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/SantaClausAVerdadeiraHistoriadePapaiNoel_1798413711.jpg",
+      "local_filename": "SantaClausAVerdadeiraHistoriadePapaiNoel_1798413711.jpg",
       "width_px": 300,
       "height_px": 400,
       "is_active": 1,
-      "updated_at": "2026-12-27T16:45:29"
+      "updated_at": "2026-12-27T20:21:51"
     }
   ]
 }
