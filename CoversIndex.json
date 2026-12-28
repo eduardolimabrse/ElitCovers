@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-27T23:22:03.557405Z",
+  "updated_at": "2026-12-28T00:41:12.772193Z",
   "dimensions": "300x400",
   "total": 1,
   "covers": [
     {
       "id": 1,
-      "name": "Santa Claus: A Verdadeira Historia de Papai Noel - 1985",
-      "genre": "Fantasia",
-      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/SantaClausAVerdadeiraHistoriadePapaiNoel_1798413711.jpg",
-      "local_filename": "SantaClausAVerdadeiraHistoriadePapaiNoel_1798413711.jpg",
+      "name": "Churrasquinho Menos é Mais Vol. 1",
+      "genre": "Música",
+      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/ChurrasquinhoMenoseMaisVol1_1798418460.jpg",
+      "local_filename": "ChurrasquinhoMenoseMaisVol1_1798418460.jpg",
       "width_px": 300,
       "height_px": 400,
       "is_active": 1,
-      "updated_at": "2026-12-27T20:21:51"
+      "updated_at": "2026-12-27T21:41:00"
     }
   ]
 }
