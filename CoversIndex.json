@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-28T00:48:44.431289Z",
+  "updated_at": "2026-12-28T03:04:24.882832Z",
   "dimensions": "300x400",
   "total": 1,
   "covers": [
     {
       "id": 1,
-      "name": "Churrasquinho Menos é Mais Vol. 1",
+      "name": "Churrasquinho Menos É Mais - Vol. 1",
       "genre": "Música",
-      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/ChurrasquinhoMenoseMaisVol1_1798418460.jpg",
-      "local_filename": "ChurrasquinhoMenoseMaisVol1_1798418460.jpg",
+      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/ChurrasquinhoMenosEMaisVol1_1798427052.jpg",
+      "local_filename": "ChurrasquinhoMenosEMaisVol1_1798427052.jpg",
       "width_px": 300,
       "height_px": 400,
       "is_active": 1,
-      "updated_at": "2026-12-27T21:41:00"
+      "updated_at": "2026-12-28T00:04:12"
     }
   ]
 }
