@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:22:59.295717Z",
+  "updated_at": "2026-12-29T07:23:27.517971Z",
   "dimensions": "300x400",
   "total": 3,
   "covers": [
@@ -27,14 +27,14 @@
     },
     {
       "id": 3,
-      "name": "Churrasquinho do Menos é Mais Vol.2 (Cópia)",
+      "name": "Churrasquinho do Menos é Mais Vol.3",
       "genre": "Música",
-      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/ChurrasquinhodoMenoseMaisVol2_1798525585.jpg",
-      "local_filename": "",
+      "cover_url": "https://raw.githubusercontent.com/eduardolimabrse/ElitCovers/refs/heads/main/ChurrasquinhodoMenoseMaisVol3_1798529001.jpg",
+      "local_filename": "ChurrasquinhodoMenoseMaisVol3_1798529001.jpg",
       "width_px": 300,
       "height_px": 400,
       "is_active": 1,
-      "updated_at": "2026-12-29T04:22:53"
+      "updated_at": "2026-12-29T04:23:21"
     }
   ]
 }
